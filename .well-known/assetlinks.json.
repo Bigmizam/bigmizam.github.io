@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bigmizam.twa",
+        "sha256_cert_fingerprints": ["95:94:51:E5:F6:BD:ED:C3:83:B8:F0:DE:DA:43:18:A8:A0:40:E6:4E:A0:2A:8B:9D:E8:4C:A0:7B:BE:5C:59:E3"]
+      }
+    }]
